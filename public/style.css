@@ -1,0 +1,202 @@
+/* 1. Global Variables (Your Theme) */
+:root {
+    --primary-color: #2c3e50;
+    --accent-color: #3498db;
+    --bg-color: #ecf0f1;
+    --text-color: #333;
+    --card-bg: #ffffff;
+    --radius: 8px;
+    --shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+/* 2. Base Resets */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    padding: 2rem;
+}
+
+.container {
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+h1 {
+    text-align: center;
+    color: var(--primary-color);
+    margin-bottom: 2rem;
+}
+
+/* 3. Task Card Styling */
+.task-card {
+    background: var(--card-bg);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    border-left: 6px solid var(--accent-color);
+    padding: 1.5rem;
+    margin-bottom: 1rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: transform 0.2s; /* Smooth animation for hover */
+}
+
+.task-card:hover {
+    transform: translateY(-3px); /* Lifts the card slightly when hovered */
+}
+
+.status-badge {
+    background: #f1c40f;
+    color: #fff;
+    padding: 0.35rem 0.85rem;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+/* 4. Input Form Styling */
+.input-group {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 2rem;
+}
+
+input[type="text"] {
+    flex: 1;
+    padding: 0.8rem;
+    border: 2px solid #ddd;
+    border-radius: var(--radius);
+    outline: none;
+    font-size: 1rem;
+}
+
+input[type="text"]:focus {
+    border-color: var(--accent-color);
+}
+
+button {
+    padding: 0.8rem 1.5rem;
+    background-color: var(--accent-color);
+    color: white;
+    border: none;
+    border-radius: var(--radius);
+    cursor: pointer;
+    font-weight: bold;
+    transition: background 0.3s;
+}
+
+button:hover {
+    background-color: var(--primary-color);
+}
+
+/* 5. Action Buttons Styling */
+.actions {
+    display: flex;
+    gap: 8px;
+}
+
+.btn-complete {
+    background-color: #2ecc71;
+    padding: 0.5rem;
+    font-size: 0.8rem;
+}
+
+.btn-delete {
+    background-color: var(--danger);
+    padding: 0.5rem;
+    font-size: 0.8rem;
+}
+
+/* 6. Completed State */
+.task-card.completed {
+    border-left-color: #2ecc71;
+    opacity: 0.7;
+}
+
+.task-card.completed h3 {
+    text-decoration: line-through;
+    color: #888;
+}
+
+:root {
+    /* ... previous variables ... */
+    --danger: #e74c3c;
+}
+
+/* ... Keep your existing :root and base styles ... */
+
+:root {
+    --primary-color: #2c3e50;
+    --accent-color: #3498db;
+    --bg-color: #ecf0f1;
+    --text-color: #333;
+    --card-bg: #ffffff;
+    --radius: 8px;
+    --shadow: 0 4px 6px rgba(0,0,0,0.1);
+    --danger: #e74c3c;
+    --success: #2ecc71;
+}
+
+/* New Control Section Styles */
+.controls {
+    margin-bottom: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+#search-input {
+    padding: 0.6rem;
+    border: 1px solid #ccc;
+    border-radius: var(--radius);
+}
+
+.filter-buttons {
+    display: flex;
+    gap: 5px;
+}
+
+.filter-btn {
+    flex: 1;
+    padding: 0.5rem;
+    background: #ddd;
+    color: var(--text-color);
+    font-size: 0.8rem;
+}
+
+.filter-btn.active {
+    background: var(--primary-color);
+    color: white;
+}
+
+/* Error and Empty States */
+.error-msg {
+    color: var(--danger);
+    text-align: center;
+    padding: 20px;
+    background: #fee;
+    border-radius: var(--radius);
+}
+
+.empty-msg {
+    text-align: center;
+    color: #888;
+    padding: 20px;
+    font-style: italic;
+}
+
+/* Action Buttons */
+.btn-complete { background-color: var(--success); }
+.btn-delete { background-color: var(--danger); }
+
+/* Completed State */
+.task-card.completed { border-left-color: var(--success); opacity: 0.6; }
+.task-card.completed h3 { text-decoration: line-through; }
